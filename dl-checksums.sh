@@ -57,6 +57,6 @@ dl_ver() {
     dl "$ver" windows amd64
 }
 
-for v in "${@:-0.12.1}"; do
+for v in "${@:-0.12.3}"; do
     dl_ver "$v"
 done
