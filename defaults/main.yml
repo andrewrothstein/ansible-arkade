@@ -1,6 +1,6 @@
 ---
 # defaults file for arkade
-arkade_ver: 0.12.1
+arkade_ver: 0.12.3
 arkade_arch_map:
   arm64: arm64
   aarch64: arm64
@@ -1464,3 +1464,29 @@ arkade_checksums:
     linux-armhf: sha256:24e18105a03e857d548391faa4cee5b1fd8ef8bf17c7adbd68819296fc8643af
     # https://github.com/alexellis/arkade/releases/download/0.12.1/arkade.exe.sha256
     windows-amd64: sha256:50b9186d0d3cfeb5f356152d8efe3ae4df5df4e6b6b25b2284f90d9e4495bd24
+  '0.12.2':
+    # https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-darwin.sha256
+    darwin-amd64: sha256:cf42f6b5ddcddd502617bb05b6f0e183429488b4eee02c687212b6663e6a85cf
+    # https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-darwin-arm64.sha256
+    darwin-arm64: sha256:c0fd9199d83fc9c0290e1f941b8280175f5c464b740c941fb0db316177826210
+    # https://github.com/alexellis/arkade/releases/download/0.12.2/arkade.sha256
+    linux-amd64: sha256:1839019b5fab7a0e5fd5e1142a96290fcba9355e82c9fc00bd7628ab3417443d
+    # https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-arm64.sha256
+    linux-arm64: sha256:53b1cce6b2b8a9cf21f7f5191081405f838d0c69657cdb98076c2122d8e9932d
+    # https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-armhf.sha256
+    linux-armhf: sha256:873439b8f9335811095e71dec6abde0171b27b8869d4fc533e34d1d6439e2f3d
+    # https://github.com/alexellis/arkade/releases/download/0.12.2/arkade.exe.sha256
+    windows-amd64: sha256:a19e3ae0efb5a812c04b4b97313f32534978f86721d6e1f6b527140e4408eab0
+  '0.12.3':
+    # https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-darwin.sha256
+    darwin-amd64: sha256:d2056841ef9163056e0dd6b3d1287d7de86412c83a51eca8c14b1443b3487698
+    # https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-darwin-arm64.sha256
+    darwin-arm64: sha256:bd907f790d72ef77494ece13ded352cb8b5adab9f08f8ef85b443a6b243077b1
+    # https://github.com/alexellis/arkade/releases/download/0.12.3/arkade.sha256
+    linux-amd64: sha256:6f90d0e822a17b0849c913ab1d5aacd1e11775d472ddadc9d1974796aea834ee
+    # https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-arm64.sha256
+    linux-arm64: sha256:4e4c9f38155265a88a67b29e740ec12bad97cfe1d9ce122f379f5d7c2622162f
+    # https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-armhf.sha256
+    linux-armhf: sha256:2ccf2a6aff26ad3def76b6b2e93b62e1d9a2017ff9a3030be15a70af1744fa29
+    # https://github.com/alexellis/arkade/releases/download/0.12.3/arkade.exe.sha256
+    windows-amd64: sha256:ac1d6ea5708d0c3e29e8acc645933e97e75f2f8876711ff288df589ad0ef2eb4
